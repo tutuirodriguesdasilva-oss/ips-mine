@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>IPS Mine</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .item {
+            background: white;
+            padding: 15px;
+            margin: 10px auto;
+            width: 300px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 6px;
+            box-shadow: 0px 0px 6px rgba(0,0,0,0.1);
+        }
+
+        button {
+            padding: 5px 10px;
+            border: none;
+            background: #007bff;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0059c9;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>IPS Mine</h1>
+
+    <div class="item">
+        <span>bawmc.net</span>
+        <button onclick="copiar('bawmc.net')">Copiar</button>
+    </div>
+
+    <div class="item">
+        <span>mush.com.br</span>
+        <button onclick="copiar('mush.com.br')">Copiar</button>
+    </div>
+
+    <div class="item">
+        <span>chickencraft.nl</span>
+        <button onclick="copiar('chickencraft.nl')">Copiar</button>
+    </div>
+
+    <script>
+        function copiar(texto) {
+            navigator.clipboard.writeText(texto)
+                .then(() => alert("IP copiado: " + texto))
+                .catch(() => alert("Falha ao copiar!"));
+        }
+    </script>
+
+</body>
+</html>
